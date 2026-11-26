@@ -111,4 +111,4 @@ each such arrow is labelled on screen.
 - Manim Community Edition documentation, https://docs.manim.community
 - AI tools: Claude (Anthropic) helped draft the storyboard, the maths verification script and the Manim code.
   The voice-over is recorded by the student. (Edit this to be accurate.)
-- Music: none (edit if you add a track).
+- Music: https://youtu.be/mH_TbiuucEI?si=JZtxlciSoJc8QZqT.
