@@ -56,13 +56,30 @@ Single scene by hand: `manim -r 1920,1080 --fps 30 src/scene3_visual_intuition.p
 use `--preview` while you are checking things.
 
 Colour code: cyan = surface, yellow = gradient, green = point P, orange/pink = x/y directions, white = equations.
+
 ## Mathematics used
 
-f(x, y) = x^2 + y^2, df/dx = 2x, df/dy = 2y, grad f = (2x, 2y), grad f(1,1) = (2,2), |grad f(1,1)| = 2 sqrt 2,
-D_u f = grad f . u = |grad f| cos(theta), maximum 2 sqrt 2 at theta = 0 (u = (1/sqrt 2, 1/sqrt 2)); D_u f = 2 for u = (1, 0).
-Contours x^2 + y^2 = c are circles; along a contour D_t f = grad f . t = 0, so grad f is perpendicular to the contour.
-In the 3D and plane views, gradient arrows are drawn shorter than their true length where the screen would not fit them;
-each such arrow is labelled on screen.
+Let \(f(x, y) = x^2 + y^2\).
+
+- Partial derivatives: \(\frac{\partial f}{\partial x} = 2x\), \(\frac{\partial f}{\partial y} = 2y\)
+- Gradient: \(\nabla f = (2x, 2y)\)
+- At \((1, 1)\): \(\nabla f(1, 1) = (2, 2)\)
+- Gradient magnitude: \(\|\nabla f(1, 1)\| = 2\sqrt{2}\)
+
+**Directional Derivatives**
+
+- \(D_{\mathbf{u}}f = \nabla f \cdot \mathbf{u} = \|\nabla f\|\cos(\theta)\)
+- Maximum directional derivative: \(2\sqrt{2}\), when \(\theta = 0\) and \(\mathbf{u} = \left(\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{2}}\right)\).
+- For \(\mathbf{u} = (1, 0)\), \(D_{\mathbf{u}}f = 2\).
+
+**Contours and Gradient**
+
+- The contours \(x^2 + y^2 = c\) are circles.
+- Along a contour, \(D_{\mathbf{t}}f = \nabla f \cdot \mathbf{t} = 0\), so the gradient is perpendicular to the contour.
+
+**Visualization Note**
+
+In the 3D and plane views, gradient arrows are drawn shorter than their true length when they would not fit on the screen. Each shortened arrow is labelled with its true magnitude.
 
 ## References and AI disclosure
 
