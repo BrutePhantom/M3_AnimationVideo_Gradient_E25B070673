@@ -1,0 +1,5 @@
+media/
+media_preview/
+__pycache__/
+*.pyc
+video/clips.txt
