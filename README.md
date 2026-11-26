@@ -57,7 +57,6 @@ use `--preview` while you are checking things.
 
 Colour code: cyan = surface, yellow = gradient, green = point P, orange/pink = x/y directions, white = equations.
 
-## Mathematics used
 ## Mathematics Used
 
 Let $f(x, y) = x^2 + y^2$.
