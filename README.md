@@ -58,29 +58,29 @@ use `--preview` while you are checking things.
 Colour code: cyan = surface, yellow = gradient, green = point P, orange/pink = x/y directions, white = equations.
 
 ## Mathematics used
+## Mathematics Used
 
-Let \(f(x, y) = x^2 + y^2\).
+Let $f(x, y) = x^2 + y^2$.
 
-- Partial derivatives: \(\frac{\partial f}{\partial x} = 2x\), \(\frac{\partial f}{\partial y} = 2y\)
-- Gradient: \(\nabla f = (2x, 2y)\)
-- At \((1, 1)\): \(\nabla f(1, 1) = (2, 2)\)
-- Gradient magnitude: \(\|\nabla f(1, 1)\| = 2\sqrt{2}\)
+- Partial derivatives: $\frac{\partial f}{\partial x} = 2x$, $\frac{\partial f}{\partial y} = 2y$
+- Gradient: $\nabla f = (2x, 2y)$
+- At $(1, 1)$: $\nabla f(1, 1) = (2, 2)$
+- Gradient magnitude: $\|\nabla f(1, 1)\| = 2\sqrt{2}$
 
-**Directional Derivatives**
+### Directional Derivatives
 
-- \(D_{\mathbf{u}}f = \nabla f \cdot \mathbf{u} = \|\nabla f\|\cos(\theta)\)
-- Maximum directional derivative: \(2\sqrt{2}\), when \(\theta = 0\) and \(\mathbf{u} = \left(\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{2}}\right)\).
-- For \(\mathbf{u} = (1, 0)\), \(D_{\mathbf{u}}f = 2\).
+- $D_{\mathbf{u}}f = \nabla f \cdot \mathbf{u} = \|\nabla f\|\cos(\theta)$
+- Maximum directional derivative: $2\sqrt{2}$, when $\theta = 0$ and $\mathbf{u} = \left(\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{2}}\right)$.
+- For $\mathbf{u} = (1, 0)$, $D_{\mathbf{u}}f = 2$.
 
-**Contours and Gradient**
+### Contours and Gradient
 
-- The contours \(x^2 + y^2 = c\) are circles.
-- Along a contour, \(D_{\mathbf{t}}f = \nabla f \cdot \mathbf{t} = 0\), so the gradient is perpendicular to the contour.
+- The contours $x^2 + y^2 = c$ are circles.
+- Along a contour, $D_{\mathbf{t}}f = \nabla f \cdot \mathbf{t} = 0$, so the gradient is perpendicular to the contour.
 
-**Visualization Note**
+### Visualization Note
 
 In the 3D and plane views, gradient arrows are drawn shorter than their true length when they would not fit on the screen. Each shortened arrow is labelled with its true magnitude.
-
 ## References and AI disclosure
 
 - Stewart, J., *Calculus: Early Transcendentals* - directional derivatives and the gradient vector.
